@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.12.16 on linux)" generated="2026-12-05T23:51:52.807340" rpa="false" schemaversion="5">
+<robot generator="Robot 7.5.1 (Python 3.12.16 on linux)" generated="2026-12-06T00:34:47.447523" rpa="false" schemaversion="5">
 <suite id="s1" name="Tests" source="/home/runner/work/robot-saucedemo/robot-saucedemo/tests">
 <suite id="s1-s1" name="Api" source="/home/runner/work/robot-saucedemo/robot-saucedemo/tests/api.robot">
 <kw name="Create Session" owner="RequestsLibrary" type="SETUP">
-<msg time="2026-12-05T23:51:52.868552" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-12-06T00:34:47.572830" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>api</arg>
 <arg>https://jsonplaceholder.typicode.com</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-12-05T23:51:52.868377" elapsed="0.000418"/>
+<status status="PASS" start="2026-12-06T00:34:47.572653" elapsed="0.000447"/>
 </kw>
 <test id="s1-s1-t1" name="CT09 - Listar posts (GET)" line="8">
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-12-05T23:51:52.911117" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts 
+<msg time="2026-12-06T00:34:47.607397" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts 
  path_url=/posts 
  headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-12-05T23:51:52.911248" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts 
+<msg time="2026-12-06T00:34:47.607518" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts 
  status=200, reason=OK 
- headers={'Date': 'Sat, 05 Dec 2026 23:51:52 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'Content-Encoding': 'gzip', 'etag': 'W/"6b80-Ybsq/K6GwwqrYkAsFxqDXGC7DoM"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1790812826', 'Age': '3771', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5B2nFyq0dZcN2R2ri3L8S4Ii44cvTGolrG1wzmNhCbRztl%2FEJOmGaSV%2BCepGVx9C4N2NaqEK5i7hvVl5Fvjgdy2d4tNEPDdkgdmdVogaoNHt4XaZhZrrKJaC2iVZqLZvhLVSSLeXtUzbhqOOm9uU"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a656f61b9f06b338-PDX', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Sun, 06 Dec 2026 00:34:47 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'Content-Encoding': 'gzip', 'etag': 'W/"6b80-Ybsq/K6GwwqrYkAsFxqDXGC7DoM"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1795454361', 'Age': '6345', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=55ymfTIqFJmFnYPqJg5vJzm5ONVh4PzTDCTBTInCKIb0Yix1qKEg7i9OGvn60KXC8m%2BBrfdAaIppW9Usw0L96E5zuTq7OpmgAS%2FzceDmz8y08eiWPbxLx6l2yp54Vli9GrhvMwFc4szEe8dCVVVk"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a65734f78f85b06c-IAD', 'alt-svc': 'h3=":443"; ma=86400'} 
  body=[
   {
     "userId": 1,
@@ -241,51 +241,51 @@
     "id": 37,
     "title": "provident vel ut sit ratione est... (set the log level to DEBUG or TRACE to see the full content) 
  </msg>
-<msg time="2026-12-05T23:51:52.911366" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-12-06T00:34:47.607689" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-12-05T23:51:52.911489" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<msg time="2026-12-06T00:34:47.607838" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
 <var>${resp}</var>
 <arg>api</arg>
 <arg>/posts</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.869165" elapsed="0.042367"/>
+<status status="PASS" start="2026-12-06T00:34:47.573622" elapsed="0.034247"/>
 </kw>
 <kw name="Status Should Be" owner="RequestsLibrary">
 <arg>200</arg>
 <arg>${resp}</arg>
 <doc>Fails if response status code is different than the expected.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.911687" elapsed="0.000207"/>
+<status status="PASS" start="2026-12-06T00:34:47.608010" elapsed="0.000203"/>
 </kw>
 <kw name="Get Length" owner="BuiltIn">
-<msg time="2026-12-05T23:51:52.912572" level="INFO">Length is 100.</msg>
-<msg time="2026-12-05T23:51:52.912651" level="INFO">${total} = 100</msg>
+<msg time="2026-12-06T00:34:47.609049" level="INFO">Length is 100.</msg>
+<msg time="2026-12-06T00:34:47.609135" level="INFO">${total} = 100</msg>
 <var>${total}</var>
 <arg>${resp.json()}</arg>
 <doc>Returns and logs the length of the given item as an integer.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.911964" elapsed="0.000701"/>
+<status status="PASS" start="2026-12-06T00:34:47.608317" elapsed="0.000839"/>
 </kw>
 <kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-12-05T23:51:52.912908" level="INFO">Argument types are:
+<msg time="2026-12-06T00:34:47.609494" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${total}</arg>
 <arg>100</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.912745" elapsed="0.000200"/>
+<status status="PASS" start="2026-12-06T00:34:47.609259" elapsed="0.000294"/>
 </kw>
 <tag>api</tag>
-<status status="PASS" start="2026-12-05T23:51:52.868917" elapsed="0.044104"/>
+<status status="PASS" start="2026-12-06T00:34:47.573241" elapsed="0.036433"/>
 </test>
 <test id="s1-s1-t2" name="CT10 - Buscar post por id (GET)" line="14">
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-12-05T23:51:52.925009" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/1 
+<msg time="2026-12-06T00:34:47.620406" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/1 
  path_url=/posts/1 
  headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-12-05T23:51:52.925076" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/1 
+<msg time="2026-12-06T00:34:47.620489" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/1 
  status=200, reason=OK 
- headers={'Date': 'Sat, 05 Dec 2026 23:51:52 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1790812826', 'Age': '27058', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fYEEnFooSngdn9KMZJ1FaHj7bl5Z3QY9Rg8AGI3%2FzXZY0%2B2A%2Fw%2F%2Fo4%2BzoVOy30yjnSWegk6VbODDoHt43p%2Bhrks4RVK%2F9Jtwhkk9WdZKJHG0M7IdaaIrwOgwzNA0PZ4tXcsUc%2BMYJXOS7Lknn3Dx"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': 'a656f61bbf3bb338-PDX', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Sun, 06 Dec 2026 00:34:47 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599544', 'x-ratelimit-reset': '1791949795', 'Age': '833', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=VIBlOq%2Bt6NFLU35jkFP6dYQtrXND5vnt6Jci1F4Ww4H%2BS%2Bhchunn5X0wrf7pld3z3N6uzT1NiONQbiku%2F6o7Wwsf%2FZhWJC5O%2FB150Z%2BZoIVUIictxZpNhH0yoO11h56TP7VMkOz8v90DwfayBJ56"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': 'a65734f79fb7b06c-IAD', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={
   "userId": 1,
   "id": 1,
@@ -293,46 +293,46 @@
   "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
 } 
  </msg>
-<msg time="2026-12-05T23:51:52.925118" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-12-06T00:34:47.620542" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-12-05T23:51:52.925203" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<msg time="2026-12-06T00:34:47.620683" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
 <var>${resp}</var>
 <arg>api</arg>
 <arg>/posts/1</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.913394" elapsed="0.011828"/>
+<status status="PASS" start="2026-12-06T00:34:47.610219" elapsed="0.010497"/>
 </kw>
 <kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-12-05T23:51:52.925657" level="INFO">Argument types are:
+<msg time="2026-12-06T00:34:47.621226" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${resp.json()}[id]</arg>
 <arg>1</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.925323" elapsed="0.000372"/>
+<status status="PASS" start="2026-12-06T00:34:47.620825" elapsed="0.000456"/>
 </kw>
 <tag>api</tag>
-<status status="PASS" start="2026-12-05T23:51:52.913179" elapsed="0.012591"/>
+<status status="PASS" start="2026-12-06T00:34:47.609913" elapsed="0.011464"/>
 </test>
 <test id="s1-s1-t3" name="CT11 - Criar post (POST)" line="18">
 <kw name="Create Dictionary" owner="BuiltIn">
-<msg time="2026-12-05T23:51:52.926392" level="INFO">${body} = {'title': 'Teste QA', 'body': 'Robot Framework', 'userId': '1'}</msg>
+<msg time="2026-12-06T00:34:47.622352" level="INFO">${body} = {'title': 'Teste QA', 'body': 'Robot Framework', 'userId': '1'}</msg>
 <var>${body}</var>
 <arg>title=Teste QA</arg>
 <arg>body=Robot Framework</arg>
 <arg>userId=1</arg>
 <doc>Creates and returns a dictionary based on the given `items`.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.926116" elapsed="0.000291"/>
+<status status="PASS" start="2026-12-06T00:34:47.621978" elapsed="0.000398"/>
 </kw>
 <kw name="POST On Session" owner="RequestsLibrary">
-<msg time="2026-12-05T23:51:53.177363" level="INFO">POST Request : url=https://jsonplaceholder.typicode.com/posts 
+<msg time="2026-12-06T00:34:47.639413" level="INFO">POST Request : url=https://jsonplaceholder.typicode.com/posts 
  path_url=/posts 
  headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '63', 'Content-Type': 'application/json'} 
  body=b'{"title": "Teste QA", "body": "Robot Framework", "userId": "1"}' 
  </msg>
-<msg time="2026-12-05T23:51:53.177456" level="INFO">POST Response : url=https://jsonplaceholder.typicode.com/posts 
+<msg time="2026-12-06T00:34:47.639490" level="INFO">POST Response : url=https://jsonplaceholder.typicode.com/posts 
  status=201, reason=Created 
- headers={'Date': 'Sat, 05 Dec 2026 23:51:53 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '84', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'access-control-expose-headers': 'Location', 'Cache-Control': 'no-cache', 'etag': 'W/"54-IUtgVmAVw7XwDvoicI3CxgVcOck"', 'expires': '-1', 'location': 'https://jsonplaceholder.typicode.com/posts/101', 'pragma': 'no-cache', 'vary': 'Origin, X-HTTP-Method-Override, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1796515828', 'cf-cache-status': 'DYNAMIC', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tD%2FCde%2BDr57FO3CdoX1wd%2BHSBX5%2BkXlvN4NtGk6qMSfY0qeEijkxpTt4%2Br86WIyA5VP7W99IQQM3ebqunjwZi%2FUDXzDYjNwffo6epDypC74P%2BaPca11oUVGj1nIKJkB7zAPVdzOaGWbMXo%2BfcPkc"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a656f61bcf60b338-PDX', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Sun, 06 Dec 2026 00:34:47 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '84', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'access-control-expose-headers': 'Location', 'Cache-Control': 'no-cache', 'etag': 'W/"54-IUtgVmAVw7XwDvoicI3CxgVcOck"', 'expires': '-1', 'location': 'https://jsonplaceholder.typicode.com/posts/101', 'pragma': 'no-cache', 'vary': 'Origin, X-HTTP-Method-Override, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1796519428', 'cf-cache-status': 'DYNAMIC', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fysMAqsaTGIX4yYRaf%2B%2BjFvQojiY6aMRmo3hD6Qc5U0SDXrf6Dr5o4gYgWs09XyCGpU77DRI2Hq8yjJ%2BhoZMGHn%2FBGAstMFo1koSBUIVEDAjLKL6AvyRcdLnkpFALKxOUTnP5XVto79cUQne6TrV"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a65734f7afebb06c-IAD', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={
   "title": "Teste QA",
   "body": "Robot Framework",
@@ -340,769 +340,769 @@
   "id": 101
 } 
  </msg>
-<msg time="2026-12-05T23:51:53.177534" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-12-06T00:34:47.639537" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-12-05T23:51:53.177645" level="INFO">${resp} = &lt;Response [201]&gt;</msg>
+<msg time="2026-12-06T00:34:47.639665" level="INFO">${resp} = &lt;Response [201]&gt;</msg>
 <var>${resp}</var>
 <arg>api</arg>
 <arg>/posts</arg>
 <arg>json=${body}</arg>
 <doc>Sends a POST request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-12-05T23:51:52.926474" elapsed="0.251186"/>
+<status status="PASS" start="2026-12-06T00:34:47.622474" elapsed="0.017230"/>
 </kw>
 <kw name="Status Should Be" owner="RequestsLibrary">
 <arg>201</arg>
 <arg>${resp}</arg>
 <doc>Fails if response status code is different than the expected.</doc>
-<status status="PASS" start="2026-12-05T23:51:53.177831" elapsed="0.000183"/>
+<status status="PASS" start="2026-12-06T00:34:47.639828" elapsed="0.000141"/>
 </kw>
 <kw name="Should Be Equal" owner="BuiltIn">
 <arg>${resp.json()}[title]</arg>
 <arg>Teste QA</arg>
 <doc>Fails if the given objects are unequal.</doc>
-<status status="PASS" start="2026-12-05T23:51:53.178130" elapsed="0.000330"/>
+<status status="PASS" start="2026-12-06T00:34:47.640101" elapsed="0.000359"/>
 </kw>
 <tag>api</tag>
-<status status="PASS" start="2026-12-05T23:51:52.925898" elapsed="0.252662"/>
+<status status="PASS" start="2026-12-06T00:34:47.621596" elapsed="0.018956"/>
 </test>
 <test id="s1-s1-t4" name="CT12 - Post inexistente retorna 404" line="24">
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-12-05T23:51:53.279123" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/99999 
+<msg time="2026-12-06T00:34:47.650165" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/99999 
  path_url=/posts/99999 
  headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-12-05T23:51:53.279217" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/99999 
+<msg time="2026-12-06T00:34:47.650241" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/99999 
  status=404, reason=Not Found 
- headers={'Date': 'Sat, 05 Dec 2026 23:51:53 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '2', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1796512228', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ACQc3lgNY1ZdPHb9z2rB73pc4I%2BiG5RAbiEheBIrTKerzCpjRXLK2%2B%2Bih3rAd58S0KyDSifbQwZCFQSA1BqrQ24u87C1Jh3VxRJbL04M1%2F3U8PoePmKkrJYbgM7iRITvVIomjlOdR1vVHv2ICTpd"}]}', 'Server': 'cloudflare', 'CF-RAY': 'a656f61d69d6b338-PDX', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Sun, 06 Dec 2026 00:34:47 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '2', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1796512228', 'Age': '7084', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=c8xbI8d60NZfpezqYAKEyIEWBeQF38T51xDeKS3iN%2Fe%2BVAy1ZtohIJP2B%2BdMf7LiELvPdNiUDIqrDUUNsUzGuHSsrDKbfR4%2B%2Fqq8MnycdKAyVuLPG27uuPYKDFFwvBthNoW8yX6S5z8OWjWZ0EUr"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a65734f7c82eb06c-IAD', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={} 
  </msg>
-<msg time="2026-12-05T23:51:53.279268" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-12-06T00:34:47.650305" level="INFO">/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'jsonplaceholder.typicode.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-12-05T23:51:53.279380" level="INFO">${resp} = &lt;Response [404]&gt;</msg>
+<msg time="2026-12-06T00:34:47.650417" level="INFO">${resp} = &lt;Response [404]&gt;</msg>
 <var>${resp}</var>
 <arg>api</arg>
 <arg>/posts/99999</arg>
 <arg>expected_status=404</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-12-05T23:51:53.178913" elapsed="0.100485"/>
+<status status="PASS" start="2026-12-06T00:34:47.641135" elapsed="0.009315"/>
 </kw>
 <kw name="Status Should Be" owner="RequestsLibrary">
 <arg>404</arg>
 <arg>${resp}</arg>
 <doc>Fails if response status code is different than the expected.</doc>
-<status status="PASS" start="2026-12-05T23:51:53.279608" elapsed="0.000179"/>
+<status status="PASS" start="2026-12-06T00:34:47.650616" elapsed="0.000204"/>
 </kw>
 <tag>api</tag>
-<status status="PASS" start="2026-12-05T23:51:53.178701" elapsed="0.101160"/>
+<status status="PASS" start="2026-12-06T00:34:47.640769" elapsed="0.010179"/>
 </test>
 <doc>Testes de API REST com RequestsLibrary (JSONPlaceholder)</doc>
-<status status="PASS" start="2026-12-05T23:51:52.828410" elapsed="0.451757"/>
+<status status="PASS" start="2026-12-06T00:34:47.480795" elapsed="0.170561"/>
 </suite>
 <suite id="s1-s2" name="Compra" source="/home/runner/work/robot-saucedemo/robot-saucedemo/tests/compra.robot">
 <test id="s1-s2-t1" name="CT05 - Adicionar dois produtos ao carrinho" line="9">
 <kw name="Run Keywords" owner="BuiltIn" type="SETUP">
 <kw name="Abrir o site" owner="saucedemo">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:51:53.419611" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:34:47.870859" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:51:53.419435" elapsed="13.149875"/>
+<status status="PASS" start="2026-12-06T00:34:47.870655" elapsed="12.551804"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:06.569570" elapsed="0.000843"/>
+<status status="PASS" start="2026-12-06T00:35:00.422721" elapsed="0.000893"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:51:53.419180" elapsed="13.151344"/>
+<status status="PASS" start="2026-12-06T00:34:47.870268" elapsed="12.553477"/>
 </kw>
 <kw name="Fazer login válido" owner="saucedemo">
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:06.571471" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:00.424951" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:06.571148" elapsed="0.124469"/>
+<status status="PASS" start="2026-12-06T00:35:00.424545" elapsed="0.635190"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:06.696146" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:06.714964" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:01.060325" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:01.106874" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:06.695847" elapsed="0.048917"/>
+<status status="PASS" start="2026-12-06T00:35:01.060007" elapsed="0.095464"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:06.745106" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:01.155974" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:06.744923" elapsed="0.167195"/>
+<status status="PASS" start="2026-12-06T00:35:01.155720" elapsed="0.189445"/>
 </kw>
 <arg>${USUARIO}</arg>
 <arg>${SENHA}</arg>
-<status status="PASS" start="2026-12-05T23:52:06.570961" elapsed="0.341329"/>
+<status status="PASS" start="2026-12-06T00:35:00.424256" elapsed="0.921080"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.013274" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
+<msg time="2026-12-06T00:35:01.526134" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
 <arg>css:.inventory_list</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-12-05T23:52:06.912489" elapsed="0.100889"/>
+<status status="PASS" start="2026-12-06T00:35:01.345567" elapsed="0.180688"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:06.570720" elapsed="0.442752"/>
+<status status="PASS" start="2026-12-06T00:35:00.423950" elapsed="1.102415"/>
 </kw>
 <arg>Abrir o site</arg>
 <arg>AND</arg>
 <arg>Fazer login válido</arg>
 <doc>Executes all the given keywords in a sequence.</doc>
-<status status="PASS" start="2026-12-05T23:51:53.418754" elapsed="13.594790"/>
+<status status="PASS" start="2026-12-06T00:34:47.869727" elapsed="13.656705"/>
 </kw>
 <kw name="Adicionar produto ao carrinho" owner="saucedemo">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.014200" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<msg time="2026-12-06T00:35:01.527246" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
 <arg>id:add-to-cart-${id_produto}</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.014006" elapsed="0.042550"/>
+<status status="PASS" start="2026-12-06T00:35:01.527000" elapsed="0.064164"/>
 </kw>
 <arg>sauce-labs-backpack</arg>
-<status status="PASS" start="2026-12-05T23:52:07.013750" elapsed="0.042975"/>
+<status status="PASS" start="2026-12-06T00:35:01.526676" elapsed="0.064609"/>
 </kw>
 <kw name="Adicionar produto ao carrinho" owner="saucedemo">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.057540" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-bike-light'.</msg>
+<msg time="2026-12-06T00:35:01.592092" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-bike-light'.</msg>
 <arg>id:add-to-cart-${id_produto}</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.057294" elapsed="0.037573"/>
+<status status="PASS" start="2026-12-06T00:35:01.591835" elapsed="0.057053"/>
 </kw>
 <arg>sauce-labs-bike-light</arg>
-<status status="PASS" start="2026-12-05T23:52:07.056971" elapsed="0.038022"/>
+<status status="PASS" start="2026-12-06T00:35:01.591482" elapsed="0.057550"/>
 </kw>
 <kw name="O carrinho deve ter" owner="saucedemo">
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.095690" level="INFO">Verifying element 'css:.shopping_cart_badge' contains exact text '2'.</msg>
+<msg time="2026-12-06T00:35:01.649906" level="INFO">Verifying element 'css:.shopping_cart_badge' contains exact text '2'.</msg>
 <arg>css:.shopping_cart_badge</arg>
 <arg>${quantidade}</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.095454" elapsed="0.010882"/>
+<status status="PASS" start="2026-12-06T00:35:01.649612" elapsed="0.014947"/>
 </kw>
 <arg>2</arg>
-<status status="PASS" start="2026-12-05T23:52:07.095193" elapsed="0.011245"/>
+<status status="PASS" start="2026-12-06T00:35:01.649275" elapsed="0.015419"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.155753" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:01.753694" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.106946" elapsed="0.048959"/>
+<status status="PASS" start="2026-12-06T00:35:01.665264" elapsed="0.088595"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.156071" elapsed="0.059711"/>
+<status status="PASS" start="2026-12-06T00:35:01.754026" elapsed="0.076209"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:07.106706" elapsed="0.109191"/>
+<status status="PASS" start="2026-12-06T00:35:01.664946" elapsed="0.165406"/>
 </kw>
 <tag>compra</tag>
-<status status="PASS" start="2026-12-05T23:51:53.418225" elapsed="13.797718"/>
+<status status="PASS" start="2026-12-06T00:34:47.868965" elapsed="13.961443"/>
 </test>
 <test id="s1-s2-t2" name="CT06 - Remover produto do carrinho" line="14">
 <kw name="Run Keywords" owner="BuiltIn" type="SETUP">
 <kw name="Abrir o site" owner="saucedemo">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.217327" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:01.832236" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.217158" elapsed="0.402988"/>
+<status status="PASS" start="2026-12-06T00:35:01.832030" elapsed="0.506123"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.620388" elapsed="0.001824"/>
+<status status="PASS" start="2026-12-06T00:35:02.338434" elapsed="0.002522"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:07.216917" elapsed="0.405385"/>
+<status status="PASS" start="2026-12-06T00:35:01.831688" elapsed="0.509388"/>
 </kw>
 <kw name="Fazer login válido" owner="saucedemo">
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.623125" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:02.342427" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.622950" elapsed="0.074382"/>
+<status status="PASS" start="2026-12-06T00:35:02.342134" elapsed="0.114958"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.697813" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:07.718979" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:02.457607" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:02.483605" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.697541" elapsed="0.051211"/>
+<status status="PASS" start="2026-12-06T00:35:02.457309" elapsed="0.084380"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.749273" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:02.542225" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.748981" elapsed="0.049284"/>
+<status status="PASS" start="2026-12-06T00:35:02.541935" elapsed="0.079032"/>
 </kw>
 <arg>${USUARIO}</arg>
 <arg>${SENHA}</arg>
-<status status="PASS" start="2026-12-05T23:52:07.622760" elapsed="0.175618"/>
+<status status="PASS" start="2026-12-06T00:35:02.341751" elapsed="0.279472"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.842223" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
+<msg time="2026-12-06T00:35:02.678194" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
 <arg>css:.inventory_list</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.798545" elapsed="0.043782"/>
+<status status="PASS" start="2026-12-06T00:35:02.621529" elapsed="0.056783"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:07.622527" elapsed="0.219899"/>
+<status status="PASS" start="2026-12-06T00:35:02.341331" elapsed="0.337097"/>
 </kw>
 <arg>Abrir o site</arg>
 <arg>AND</arg>
 <arg>Fazer login válido</arg>
 <doc>Executes all the given keywords in a sequence.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.216494" elapsed="0.625983"/>
+<status status="PASS" start="2026-12-06T00:35:01.831215" elapsed="0.847290"/>
 </kw>
 <kw name="Adicionar produto ao carrinho" owner="saucedemo">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.843326" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<msg time="2026-12-06T00:35:02.679383" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
 <arg>id:add-to-cart-${id_produto}</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.843070" elapsed="0.051539"/>
+<status status="PASS" start="2026-12-06T00:35:02.679121" elapsed="0.074170"/>
 </kw>
 <arg>sauce-labs-backpack</arg>
-<status status="PASS" start="2026-12-05T23:52:07.842720" elapsed="0.052023"/>
+<status status="PASS" start="2026-12-06T00:35:02.678781" elapsed="0.074664"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:07.895160" level="INFO">Clicking button 'id:remove-sauce-labs-backpack'.</msg>
+<msg time="2026-12-06T00:35:02.754016" level="INFO">Clicking button 'id:remove-sauce-labs-backpack'.</msg>
 <arg>id:remove-sauce-labs-backpack</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.894896" elapsed="0.039933"/>
+<status status="PASS" start="2026-12-06T00:35:02.753676" elapsed="0.062734"/>
 </kw>
 <kw name="Page Should Not Contain Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:12.979750" level="INFO">Current page does not contain element 'css:.shopping_cart_badge'.</msg>
+<msg time="2026-12-06T00:35:07.833373" level="INFO">Current page does not contain element 'css:.shopping_cart_badge'.</msg>
 <arg>css:.shopping_cart_badge</arg>
 <doc>Verifies that element ``locator`` is not found on the current page.</doc>
-<status status="PASS" start="2026-12-05T23:52:07.935067" elapsed="5.044792"/>
+<status status="PASS" start="2026-12-06T00:35:02.816721" elapsed="5.016759"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.035464" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:07.903728" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:12.980412" elapsed="0.055189"/>
+<status status="PASS" start="2026-12-06T00:35:07.834153" elapsed="0.069693"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.035759" elapsed="0.058355"/>
+<status status="PASS" start="2026-12-06T00:35:07.904016" elapsed="0.069551"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:12.980153" elapsed="0.114064"/>
+<status status="PASS" start="2026-12-06T00:35:07.833819" elapsed="0.139910"/>
 </kw>
 <tag>compra</tag>
-<status status="PASS" start="2026-12-05T23:52:07.216203" elapsed="5.878060"/>
+<status status="PASS" start="2026-12-06T00:35:01.830770" elapsed="6.143020"/>
 </test>
 <test id="s1-s2-t3" name="CT07 - Finalizar compra com sucesso" line="19">
 <kw name="Run Keywords" owner="BuiltIn" type="SETUP">
 <kw name="Abrir o site" owner="saucedemo">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.095617" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:07.975617" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.095415" elapsed="0.382057"/>
+<status status="PASS" start="2026-12-06T00:35:07.975421" elapsed="0.527401"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.477803" elapsed="0.001334"/>
+<status status="PASS" start="2026-12-06T00:35:08.503128" elapsed="0.007175"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:13.095181" elapsed="0.384058"/>
+<status status="PASS" start="2026-12-06T00:35:07.975085" elapsed="0.535355"/>
 </kw>
 <kw name="Fazer login válido" owner="saucedemo">
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.480575" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:08.512997" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.480316" elapsed="0.075775"/>
+<status status="PASS" start="2026-12-06T00:35:08.511702" elapsed="0.105053"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.556598" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:13.576007" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:08.617270" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:08.648096" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.556296" elapsed="0.050932"/>
+<status status="PASS" start="2026-12-06T00:35:08.616971" elapsed="0.081504"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.607657" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:08.699042" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.607410" elapsed="0.055346"/>
+<status status="PASS" start="2026-12-06T00:35:08.698739" elapsed="0.077444"/>
 </kw>
 <arg>${USUARIO}</arg>
 <arg>${SENHA}</arg>
-<status status="PASS" start="2026-12-05T23:52:13.480052" elapsed="0.182825"/>
+<status status="PASS" start="2026-12-06T00:35:08.511263" elapsed="0.265070"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.694066" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
+<msg time="2026-12-06T00:35:08.825596" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
 <arg>css:.inventory_list</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.663033" elapsed="0.031150"/>
+<status status="PASS" start="2026-12-06T00:35:08.776534" elapsed="0.049218"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:13.479460" elapsed="0.214882"/>
+<status status="PASS" start="2026-12-06T00:35:08.510870" elapsed="0.315081"/>
 </kw>
 <arg>Abrir o site</arg>
 <arg>AND</arg>
 <arg>Fazer login válido</arg>
 <doc>Executes all the given keywords in a sequence.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.094809" elapsed="0.599591"/>
+<status status="PASS" start="2026-12-06T00:35:07.974610" elapsed="0.851422"/>
 </kw>
 <kw name="Adicionar produto ao carrinho" owner="saucedemo">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.695234" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<msg time="2026-12-06T00:35:08.827006" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
 <arg>id:add-to-cart-${id_produto}</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.694972" elapsed="0.045410"/>
+<status status="PASS" start="2026-12-06T00:35:08.826698" elapsed="0.075127"/>
 </kw>
 <arg>sauce-labs-backpack</arg>
-<status status="PASS" start="2026-12-05T23:52:13.694662" elapsed="0.045831"/>
+<status status="PASS" start="2026-12-06T00:35:08.826281" elapsed="0.075702"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.740910" level="INFO">Clicking element 'css:.shopping_cart_link'.</msg>
+<msg time="2026-12-06T00:35:08.902506" level="INFO">Clicking element 'css:.shopping_cart_link'.</msg>
 <arg>css:.shopping_cart_link</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.740689" elapsed="0.039156"/>
+<status status="PASS" start="2026-12-06T00:35:08.902199" elapsed="0.078339"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.780243" level="INFO">Clicking button 'id:checkout'.</msg>
+<msg time="2026-12-06T00:35:08.981182" level="INFO">Clicking button 'id:checkout'.</msg>
 <arg>id:checkout</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.780032" elapsed="0.049654"/>
+<status status="PASS" start="2026-12-06T00:35:08.980824" elapsed="0.062019"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.830095" level="INFO">Typing text 'Nayara' into text field 'id:first-name'.</msg>
+<msg time="2026-12-06T00:35:09.043471" level="INFO">Typing text 'Nayara' into text field 'id:first-name'.</msg>
 <arg>id:first-name</arg>
 <arg>Nayara</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.829870" elapsed="0.087572"/>
+<status status="PASS" start="2026-12-06T00:35:09.043124" elapsed="0.134491"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.917909" level="INFO">Typing text 'Vieira' into text field 'id:last-name'.</msg>
+<msg time="2026-12-06T00:35:09.178190" level="INFO">Typing text 'Vieira' into text field 'id:last-name'.</msg>
 <arg>id:last-name</arg>
 <arg>Vieira</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.917667" elapsed="0.042588"/>
+<status status="PASS" start="2026-12-06T00:35:09.177899" elapsed="0.055719"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:13.960721" level="INFO">Typing text '18000000' into text field 'id:postal-code'.</msg>
+<msg time="2026-12-06T00:35:09.234152" level="INFO">Typing text '18000000' into text field 'id:postal-code'.</msg>
 <arg>id:postal-code</arg>
 <arg>18000000</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:13.960450" elapsed="0.042941"/>
+<status status="PASS" start="2026-12-06T00:35:09.233872" elapsed="0.059306"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.003784" level="INFO">Clicking button 'id:continue'.</msg>
+<msg time="2026-12-06T00:35:09.293817" level="INFO">Clicking button 'id:continue'.</msg>
 <arg>id:continue</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.003584" elapsed="0.078976"/>
+<status status="PASS" start="2026-12-06T00:35:09.293484" elapsed="0.133327"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.082976" level="INFO">Clicking button 'id:finish'.</msg>
+<msg time="2026-12-06T00:35:09.427462" level="INFO">Clicking button 'id:finish'.</msg>
 <arg>id:finish</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.082755" elapsed="0.038556"/>
+<status status="PASS" start="2026-12-06T00:35:09.427080" elapsed="0.054381"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.121711" level="INFO">Verifying element 'css:.complete-header' contains exact text 'Thank you for your order!'.</msg>
+<msg time="2026-12-06T00:35:09.481981" level="INFO">Verifying element 'css:.complete-header' contains exact text 'Thank you for your order!'.</msg>
 <arg>css:.complete-header</arg>
 <arg>Thank you for your order!</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.121468" elapsed="0.063335"/>
+<status status="PASS" start="2026-12-06T00:35:09.481695" elapsed="0.016124"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.230592" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:09.544003" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.185357" elapsed="0.045340"/>
+<status status="PASS" start="2026-12-06T00:35:09.498442" elapsed="0.045672"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.230855" elapsed="0.057813"/>
+<status status="PASS" start="2026-12-06T00:35:09.544277" elapsed="0.068424"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:14.185111" elapsed="0.103670"/>
+<status status="PASS" start="2026-12-06T00:35:09.498119" elapsed="0.114698"/>
 </kw>
 <tag>compra</tag>
-<status status="PASS" start="2026-12-05T23:52:13.094491" elapsed="1.194342"/>
+<status status="PASS" start="2026-12-06T00:35:07.974130" elapsed="1.638745"/>
 </test>
 <test id="s1-s2-t4" name="CT08 - Checkout sem preencher dados obrigatórios" line="30">
 <kw name="Run Keywords" owner="BuiltIn" type="SETUP">
 <kw name="Abrir o site" owner="saucedemo">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.290129" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:09.614660" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.289987" elapsed="0.394324"/>
+<status status="PASS" start="2026-12-06T00:35:09.614435" elapsed="0.532657"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.684576" elapsed="0.000888"/>
+<status status="PASS" start="2026-12-06T00:35:10.147355" elapsed="0.003819"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:14.289746" elapsed="0.395832"/>
+<status status="PASS" start="2026-12-06T00:35:09.614086" elapsed="0.537206"/>
 </kw>
 <kw name="Fazer login válido" owner="saucedemo">
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.686330" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:10.152662" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.686147" elapsed="0.073862"/>
+<status status="PASS" start="2026-12-06T00:35:10.152304" elapsed="0.112093"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.760701" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:14.779164" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:10.265057" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:10.295533" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.760283" elapsed="0.050406"/>
+<status status="PASS" start="2026-12-06T00:35:10.264673" elapsed="0.077752"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.811097" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:10.343028" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.810879" elapsed="0.047528"/>
+<status status="PASS" start="2026-12-06T00:35:10.342690" elapsed="0.073255"/>
 </kw>
 <arg>${USUARIO}</arg>
 <arg>${SENHA}</arg>
-<status status="PASS" start="2026-12-05T23:52:14.685960" elapsed="0.172584"/>
+<status status="PASS" start="2026-12-06T00:35:10.151925" elapsed="0.264147"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.917036" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
+<msg time="2026-12-06T00:35:10.464142" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
 <arg>css:.inventory_list</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.858677" elapsed="0.058470"/>
+<status status="PASS" start="2026-12-06T00:35:10.416237" elapsed="0.048041"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:14.685747" elapsed="0.231495"/>
+<status status="PASS" start="2026-12-06T00:35:10.151533" elapsed="0.312871"/>
 </kw>
 <arg>Abrir o site</arg>
 <arg>AND</arg>
 <arg>Fazer login válido</arg>
 <doc>Executes all the given keywords in a sequence.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.289381" elapsed="0.627905"/>
+<status status="PASS" start="2026-12-06T00:35:09.613607" elapsed="0.850872"/>
 </kw>
 <kw name="Adicionar produto ao carrinho" owner="saucedemo">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.917992" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<msg time="2026-12-06T00:35:10.465497" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
 <arg>id:add-to-cart-${id_produto}</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.917777" elapsed="0.051307"/>
+<status status="PASS" start="2026-12-06T00:35:10.465158" elapsed="0.069581"/>
 </kw>
 <arg>sauce-labs-backpack</arg>
-<status status="PASS" start="2026-12-05T23:52:14.917484" elapsed="0.051745"/>
+<status status="PASS" start="2026-12-06T00:35:10.464752" elapsed="0.070173"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:14.969833" level="INFO">Clicking element 'css:.shopping_cart_link'.</msg>
+<msg time="2026-12-06T00:35:10.535561" level="INFO">Clicking element 'css:.shopping_cart_link'.</msg>
 <arg>css:.shopping_cart_link</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:14.969428" elapsed="0.038889"/>
+<status status="PASS" start="2026-12-06T00:35:10.535163" elapsed="0.059873"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.008848" level="INFO">Clicking button 'id:checkout'.</msg>
+<msg time="2026-12-06T00:35:10.595589" level="INFO">Clicking button 'id:checkout'.</msg>
 <arg>id:checkout</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.008528" elapsed="0.094655"/>
+<status status="PASS" start="2026-12-06T00:35:10.595276" elapsed="0.064974"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.103614" level="INFO">Clicking button 'id:continue'.</msg>
+<msg time="2026-12-06T00:35:10.660776" level="INFO">Clicking button 'id:continue'.</msg>
 <arg>id:continue</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.103365" elapsed="0.038566"/>
+<status status="PASS" start="2026-12-06T00:35:10.660472" elapsed="0.056496"/>
 </kw>
 <kw name="Element Should Contain" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.153927" level="INFO">Element 'css:[data-test="error"]' contains text 'First Name is required'.</msg>
+<msg time="2026-12-06T00:35:10.732435" level="INFO">Element 'css:[data-test="error"]' contains text 'First Name is required'.</msg>
 <arg>css:[data-test="error"]</arg>
 <arg>First Name is required</arg>
 <doc>Verifies that element ``locator`` contains text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.142112" elapsed="0.011886"/>
+<status status="PASS" start="2026-12-06T00:35:10.717180" elapsed="0.015331"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.179490" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:10.761144" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.154443" elapsed="0.025159"/>
+<status status="PASS" start="2026-12-06T00:35:10.733154" elapsed="0.028112"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.179737" elapsed="0.058477"/>
+<status status="PASS" start="2026-12-06T00:35:10.761456" elapsed="0.067490"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:15.154223" elapsed="0.084087"/>
+<status status="PASS" start="2026-12-06T00:35:10.732830" elapsed="0.096236"/>
 </kw>
 <tag>compra</tag>
-<status status="PASS" start="2026-12-05T23:52:14.289078" elapsed="0.949271"/>
+<status status="PASS" start="2026-12-06T00:35:09.613195" elapsed="1.215935"/>
 </test>
 <doc>Testes de carrinho e checkout do Sauce Demo</doc>
-<status status="PASS" start="2026-12-05T23:51:53.280433" elapsed="21.958239"/>
+<status status="PASS" start="2026-12-06T00:34:47.651803" elapsed="23.177751"/>
 </suite>
 <suite id="s1-s3" name="Login" source="/home/runner/work/robot-saucedemo/robot-saucedemo/tests/login.robot">
 <test id="s1-s3-t1" name="CT01 - Login com usuário válido" line="9">
 <kw name="Abrir o site" owner="saucedemo" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.241151" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:10.833022" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.240995" elapsed="0.399088"/>
+<status status="PASS" start="2026-12-06T00:35:10.832813" elapsed="0.530165"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.640353" elapsed="0.001131"/>
+<status status="PASS" start="2026-12-06T00:35:11.363290" elapsed="0.001322"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:15.240729" elapsed="0.400939"/>
+<status status="PASS" start="2026-12-06T00:35:10.832432" elapsed="0.532324"/>
 </kw>
 <kw name="Fazer login válido" owner="saucedemo">
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.642944" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:11.366261" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.642694" elapsed="0.074400"/>
+<status status="PASS" start="2026-12-06T00:35:11.365952" elapsed="0.111949"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.717974" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:15.734638" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:11.478578" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:11.503679" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.717295" elapsed="0.045307"/>
+<status status="PASS" start="2026-12-06T00:35:11.478185" elapsed="0.076145"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.763100" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:11.554927" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.762823" elapsed="0.046747"/>
+<status status="PASS" start="2026-12-06T00:35:11.554593" elapsed="0.076206"/>
 </kw>
 <arg>${USUARIO}</arg>
 <arg>${SENHA}</arg>
-<status status="PASS" start="2026-12-05T23:52:15.642279" elapsed="0.167409"/>
+<status status="PASS" start="2026-12-06T00:35:11.365539" elapsed="0.265432"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.870548" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
+<msg time="2026-12-06T00:35:11.677423" level="INFO">Current page contains element 'css:.inventory_list'.</msg>
 <arg>css:.inventory_list</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.809825" elapsed="0.060842"/>
+<status status="PASS" start="2026-12-06T00:35:11.631200" elapsed="0.046359"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:15.641930" elapsed="0.228834"/>
+<status status="PASS" start="2026-12-06T00:35:11.365084" elapsed="0.312649"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.871141" level="INFO">Verifying element 'css:.title' contains exact text 'Products'.</msg>
+<msg time="2026-12-06T00:35:11.678255" level="INFO">Verifying element 'css:.title' contains exact text 'Products'.</msg>
 <arg>css:.title</arg>
 <arg>Products</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.870904" elapsed="0.013649"/>
+<status status="PASS" start="2026-12-06T00:35:11.677927" elapsed="0.017736"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:15.953265" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:11.775569" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.885391" elapsed="0.067983"/>
+<status status="PASS" start="2026-12-06T00:35:11.696339" elapsed="0.079366"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:15.953558" elapsed="0.058487"/>
+<status status="PASS" start="2026-12-06T00:35:11.775874" elapsed="0.067200"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:15.884982" elapsed="0.127161"/>
+<status status="PASS" start="2026-12-06T00:35:11.696011" elapsed="0.147178"/>
 </kw>
 <tag>login</tag>
-<status status="PASS" start="2026-12-05T23:52:15.240392" elapsed="0.771791"/>
+<status status="PASS" start="2026-12-06T00:35:10.832002" elapsed="1.011244"/>
 </test>
 <test id="s1-s3-t2" name="CT02 - Login com senha inválida" line="13">
 <kw name="Abrir o site" owner="saucedemo" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.013233" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:11.844692" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.013059" elapsed="0.432284"/>
+<status status="PASS" start="2026-12-06T00:35:11.844426" elapsed="0.528650"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.445613" elapsed="0.001243"/>
+<status status="PASS" start="2026-12-06T00:35:12.373380" elapsed="0.003149"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:16.012783" elapsed="0.434175"/>
+<status status="PASS" start="2026-12-06T00:35:11.844065" elapsed="0.532630"/>
 </kw>
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.451753" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:12.378035" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.447536" elapsed="0.078280"/>
+<status status="PASS" start="2026-12-06T00:35:12.377525" elapsed="0.113355"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.526211" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:16.544796" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:12.491393" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:12.523847" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.525984" elapsed="0.049038"/>
+<status status="PASS" start="2026-12-06T00:35:12.491093" elapsed="0.077677"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.575562" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:12.569274" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.575284" elapsed="0.048712"/>
+<status status="PASS" start="2026-12-06T00:35:12.569026" elapsed="0.076808"/>
 </kw>
 <arg>standard_user</arg>
 <arg>senha_errada</arg>
-<status status="PASS" start="2026-12-05T23:52:16.447179" elapsed="0.176937"/>
+<status status="PASS" start="2026-12-06T00:35:12.376998" elapsed="0.268987"/>
 </kw>
 <kw name="Element Should Contain" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.640796" level="INFO">Element 'css:[data-test="error"]' contains text 'Username and password do not match'.</msg>
+<msg time="2026-12-06T00:35:12.668113" level="INFO">Element 'css:[data-test="error"]' contains text 'Username and password do not match'.</msg>
 <arg>css:[data-test="error"]</arg>
 <arg>Username and password do not match</arg>
 <doc>Verifies that element ``locator`` contains text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.624273" elapsed="0.016616"/>
+<status status="PASS" start="2026-12-06T00:35:12.646194" elapsed="0.022043"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.700921" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:12.734878" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.641420" elapsed="0.059610"/>
+<status status="PASS" start="2026-12-06T00:35:12.669062" elapsed="0.065941"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.701203" elapsed="0.057674"/>
+<status status="PASS" start="2026-12-06T00:35:12.735196" elapsed="0.071251"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:16.641177" elapsed="0.117790"/>
+<status status="PASS" start="2026-12-06T00:35:12.668606" elapsed="0.137958"/>
 </kw>
 <tag>login</tag>
-<status status="PASS" start="2026-12-05T23:52:16.012408" elapsed="0.746598"/>
+<status status="PASS" start="2026-12-06T00:35:11.843566" elapsed="0.963053"/>
 </test>
 <test id="s1-s3-t3" name="CT03 - Login com usuário bloqueado" line="17">
 <kw name="Abrir o site" owner="saucedemo" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:16.760212" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:12.807990" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:16.760001" elapsed="0.368774"/>
+<status status="PASS" start="2026-12-06T00:35:12.807769" elapsed="0.525700"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.128982" elapsed="0.001068"/>
+<status status="PASS" start="2026-12-06T00:35:13.333772" elapsed="0.003240"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:16.759631" elapsed="0.370514"/>
+<status status="PASS" start="2026-12-06T00:35:12.807380" elapsed="0.529769"/>
 </kw>
 <kw name="Fazer login com" owner="saucedemo">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.131099" level="INFO">Typing text 'locked_out_user' into text field 'id:user-name'.</msg>
+<msg time="2026-12-06T00:35:13.338186" level="INFO">Typing text 'locked_out_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${usuario}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.130850" elapsed="0.075746"/>
+<status status="PASS" start="2026-12-06T00:35:13.337824" elapsed="0.111385"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.206989" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-12-05T23:52:17.226847" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-12-06T00:35:13.449788" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-06T00:35:13.480247" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${senha}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.206763" elapsed="0.051159"/>
+<status status="PASS" start="2026-12-06T00:35:13.449423" elapsed="0.079260"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.258278" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:13.529227" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.258084" elapsed="0.051607"/>
+<status status="PASS" start="2026-12-06T00:35:13.528921" elapsed="0.079732"/>
 </kw>
 <arg>locked_out_user</arg>
 <arg>secret_sauce</arg>
-<status status="PASS" start="2026-12-05T23:52:17.130335" elapsed="0.179489"/>
+<status status="PASS" start="2026-12-06T00:35:13.337422" elapsed="0.271373"/>
 </kw>
 <kw name="Element Should Contain" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.323192" level="INFO">Element 'css:[data-test="error"]' contains text 'Sorry, this user has been locked out'.</msg>
+<msg time="2026-12-06T00:35:13.631443" level="INFO">Element 'css:[data-test="error"]' contains text 'Sorry, this user has been locked out'.</msg>
 <arg>css:[data-test="error"]</arg>
 <arg>Sorry, this user has been locked out</arg>
 <doc>Verifies that element ``locator`` contains text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.309988" elapsed="0.013292"/>
+<status status="PASS" start="2026-12-06T00:35:13.608971" elapsed="0.022625"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.385234" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:13.664574" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.323826" elapsed="0.061518"/>
+<status status="PASS" start="2026-12-06T00:35:13.632418" elapsed="0.032311"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.385537" elapsed="0.058630"/>
+<status status="PASS" start="2026-12-06T00:35:13.664920" elapsed="0.067669"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:17.323579" elapsed="0.120678"/>
+<status status="PASS" start="2026-12-06T00:35:13.631997" elapsed="0.100742"/>
 </kw>
 <tag>login</tag>
-<status status="PASS" start="2026-12-05T23:52:16.759239" elapsed="0.685059"/>
+<status status="PASS" start="2026-12-06T00:35:12.806979" elapsed="0.925817"/>
 </test>
 <test id="s1-s3-t4" name="CT04 - Login com campos vazios" line="21">
 <kw name="Abrir o site" owner="saucedemo" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.445385" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-12-06T00:35:13.734147" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <arg>options=add_argument("--no-sandbox");add_argument("--disable-dev-shm-usage");add_argument("--window-size=1366,768")</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.445214" elapsed="0.365147"/>
+<status status="PASS" start="2026-12-06T00:35:13.733932" elapsed="0.509893"/>
 </kw>
 <kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
 <arg>5s</arg>
 <doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.810629" elapsed="0.002604"/>
+<status status="PASS" start="2026-12-06T00:35:14.244114" elapsed="0.002921"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:17.444943" elapsed="0.368374"/>
+<status status="PASS" start="2026-12-06T00:35:13.733527" elapsed="0.513638"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.813649" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-12-06T00:35:14.247849" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.813435" elapsed="0.060566"/>
+<status status="PASS" start="2026-12-06T00:35:14.247374" elapsed="0.096683"/>
 </kw>
 <kw name="Element Should Contain" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.889345" level="INFO">Element 'css:[data-test="error"]' contains text 'Username is required'.</msg>
+<msg time="2026-12-06T00:35:14.367352" level="INFO">Element 'css:[data-test="error"]' contains text 'Username is required'.</msg>
 <arg>css:[data-test="error"]</arg>
 <arg>Username is required</arg>
 <doc>Verifies that element ``locator`` contains text ``expected``.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.874222" elapsed="0.015266"/>
+<status status="PASS" start="2026-12-06T00:35:14.344336" elapsed="0.023138"/>
 </kw>
 <kw name="Fechar o site" owner="saucedemo" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-12-05T23:52:17.950730" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-06T00:35:14.446211" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.890258" elapsed="0.060562"/>
+<status status="PASS" start="2026-12-06T00:35:14.368353" elapsed="0.077994"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-12-05T23:52:17.950955" elapsed="0.057497"/>
+<status status="PASS" start="2026-12-06T00:35:14.446539" elapsed="0.073952"/>
 </kw>
-<status status="PASS" start="2026-12-05T23:52:17.889906" elapsed="0.118668"/>
+<status status="PASS" start="2026-12-06T00:35:14.367887" elapsed="0.152718"/>
 </kw>
 <tag>login</tag>
-<status status="PASS" start="2026-12-05T23:52:17.444546" elapsed="0.564074"/>
+<status status="PASS" start="2026-12-06T00:35:13.733108" elapsed="0.787588"/>
 </test>
 <doc>Testes de login do Sauce Demo</doc>
-<status status="PASS" start="2026-12-05T23:52:15.238972" elapsed="2.769954"/>
+<status status="PASS" start="2026-12-06T00:35:10.830132" elapsed="3.691017"/>
 </suite>
-<status status="PASS" start="2026-12-05T23:51:52.807915" elapsed="25.201333"/>
+<status status="PASS" start="2026-12-06T00:34:47.448315" elapsed="27.073603"/>
 </suite>
 <statistics>
 <total>
