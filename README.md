@@ -53,4 +53,4 @@ Os resultados ficam em `results/report.html`.
 ## 👩‍💻 Autora
 
 **Nayara Vieira** – Analista de QA
-[LinkedIn](https://www.linkedin.com/in/nayaravieira-pcd/) · [Portfólio](https://dev-nayara-vieira.netlify.app)
+[LinkedIn](https://www.linkedin.com/in/nayaravieira-pcd/) · [Portfólio](https://nayara-vieira-qa.netlify.app)
